@@ -5,7 +5,7 @@
 
 #ouput
 
+<img width="1509" height="1042" alt="image" src="https://github.com/user-attachments/assets/f3e9f14c-2475-4ef1-ab86-9c329ce7d41b" />
 
-<img width="1205" height="832" alt="image" src="https://github.com/user-attachments/assets/2c60204d-33e8-4687-8eff-2aabc5d820fe" />
 
 
